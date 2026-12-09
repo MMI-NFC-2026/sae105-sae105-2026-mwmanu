@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!-- Auteur : Emmanuel MWANDA BINDA, BUT MMI, groupe A2 — SAÉ 105, client fictif Le Dé Rouge -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La ludothèque — Le Dé Rouge</title>
+  <meta name="description" content="Ouverte en 2012, la ludothèque du Dé Rouge prête plus de 800 jeux à 350 familles adhérentes à Audincourt.">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="entete__logo" href="/index.html">
+      <img src="/medias/logo.svg" alt="" width="40" height="40">
+      Le Dé Rouge
+    </a>
+    <button class="entete__bouton-menu" type="button" popovertarget="menu">Menu</button>
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="menu__lien" href="/jeux.html">Les jeux</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/la-ludotheque.html" aria-current="page">La ludothèque</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/contact.html">Contact</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <nav class="ariane" aria-label="Fil d'Ariane">
+      <ol class="ariane__liste">
+        <li class="ariane__item"><a href="/index.html">Accueil</a></li>
+        <li class="ariane__item"><span aria-current="page">La ludothèque</span></li>
+      </ol>
+    </nav>
+
+    <h1>La ludothèque</h1>
+    <p class="intro">Ouverte en 2012, la ludothèque du Dé Rouge prête plus de 800 jeux à 350 familles adhérentes. Une association de 25 bénévoles et 2 ludothécaires.</p>
+
+    <figure class="video">
+      <!-- Vidéo Pexels : « Friends Playing Board Game », Pavel Danilyuk, 13 s, HD 1280 × 720 -->
+      <video class="video__lecteur" controls preload="metadata" width="1280" height="720">
+        <source src="/medias/soiree-jeux.mp4" type="video/mp4">
+        <track kind="subtitles" src="/medias/soiree-jeux.vtt" srclang="fr" label="Français" default>
+        <p>Votre navigateur ne lit pas la vidéo. <a href="/medias/soiree-jeux.mp4">Télécharger la vidéo « Une soirée jeux au Dé Rouge »</a>.</p>
+      </video>
+      <figcaption class="video__legende">Une soirée jeux au Dé Rouge — 13 s, sous-titrée</figcaption>
+    </figure>
+
+    <section class="histoire" aria-labelledby="histoire-titre">
+      <h2 id="histoire-titre">Notre histoire</h2>
+      <p>Le Dé Rouge est né d’une soirée entre amis et d’un constat : un bon jeu coûte cher, et on y joue rarement plus de dix fois. Et si on les mettait en commun ?</p>
+      <p>Les cent premiers jeux venaient des greniers des fondateurs. Aujourd’hui, la ludothèque en achète une cinquantaine par an, accueille les écoles de la ville le mardi et organise un festival du jeu chaque printemps.</p>
+    </section>
+
+    <figure class="citation">
+      <blockquote class="citation__texte">
+        <p>« Le jeu, c’est la seule activité où l’on a le droit de perdre devant tout le monde, et d’en rire. »</p>
+      </blockquote>
+      <figcaption class="citation__auteur">Nadia Benmoussa, ludothécaire</figcaption>
+    </figure>
+
+    <section class="equipe" aria-labelledby="equipe-titre">
+      <h2 id="equipe-titre">L’équipe</h2>
+      <ul class="equipe__liste">
+        <li class="equipe__membre">
+          <h3 class="equipe__nom">Nadia Benmoussa</h3>
+          <p class="equipe__role">Ludothécaire</p>
+        </li>
+        <li class="equipe__membre">
+          <h3 class="equipe__nom">Thomas Girard</h3>
+          <p class="equipe__role">Ludothécaire</p>
+        </li>
+        <li class="equipe__membre">
+          <h3 class="equipe__nom">Hélène Vuillemin</h3>
+          <p class="equipe__role">Présidente</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="partenaires" aria-labelledby="partenaires-titre">
+      <h2 id="partenaires-titre">Nos partenaires</h2>
+      <!-- Logos fictifs à dessiner : si le logo remplace le nom, alt = nom du partenaire -->
+      <ul class="partenaires__liste">
+        <li>Centre social Les Tilleuls</li>
+        <li>Éditions Petit Pion</li>
+        <li>Boulangerie Le Fournil</li>
+        <li>École des Acacias</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="pied">
+    <p class="pied__nom">Le Dé Rouge</p>
+    <p class="pied__statut">Ludothèque associative</p>
+    <address class="pied__adresse">
+      <p>7 place des Halles, 25400 Audincourt</p>
+      <p>mercredi 14 h – 19 h · vendredi 17 h – 22 h · samedi 10 h – 18 h</p>
+      <p>Courriel : <a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a></p>
+      <p>Téléphone : <a href="tel:+33353010033">03 53 01 00 33</a></p>
+    </address>
+    <nav class="pied__liens" aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="/jeux.html">Les jeux</a></li>
+        <li><a href="/la-ludotheque.html">La ludothèque</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <p class="pied__copyright"><small>© 2027 Le Dé Rouge — association loi 1901</small></p>
+  </footer>
+</body>
+</html>
