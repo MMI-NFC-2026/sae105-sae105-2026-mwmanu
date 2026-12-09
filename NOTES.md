@@ -5,7 +5,7 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 ## La maquette
 
 ## Le HTML
-## Jeudi matin 
+## mercredi matin 
 - Images : les 13 WebP étaient déjà exportés. J'ai corrigé les attributs height de 12 images pour qu'ils correspondent aux vraies dimensions (ex. fiche-1-galerie-2 en 640 × 960, mots-en-fuite en 640 × 640).
 - Logo : medias/logo.svg activé dans l'en-tête des 8 pages (alt vide car le nom du site est dans le même lien).
 - Vidéo : ajout de medias/soiree-jeux.mp4 (« Friends Playing Board Game », Pavel Danilyuk, Pexels, 1280 × 720) et de sous-titres français soiree-jeux.vtt.
