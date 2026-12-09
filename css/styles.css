@@ -1,19 +1,6 @@
-/* ==========================================================================
-   Le Dé Rouge — feuille de style
-   Auteur : Emmanuel MWANDA BINDA, BUT MMI, groupe A2 — SAÉ 105
-   Charte « Naturel ». Mobile d'abord (maquette en 360 px), puis grand écran.
-   ========================================================================== */
-
-/* Polices : Nunito (titres) et Nunito Sans (texte), Google Fonts, licence SIL OFL */
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap");
 
-
-/* ==========================================================================
-   1. Système : les variables de la charte (reprises de la collection Figma)
-   ========================================================================== */
-
 :root {
-  /* Couleurs, nommées par rôle */
   --couleur-surface-principale: #f4f1e8;
   --couleur-surface-alternee: #e4e7d4;
   --couleur-surface-accent-doux: #d8e5c0;
@@ -26,50 +13,39 @@
   --couleur-bordure-decorative: #c8ccb2;
   --couleur-voile-image: #f5ede333;
 
-  /* Polices */
   --police-titre: "Nunito", system-ui, sans-serif;
   --police-texte: "Nunito Sans", system-ui, sans-serif;
 
-  /* Échelle typographique (px de la maquette convertis en rem, base 16 px) */
-  --taille-petit: 0.875rem;    /* 14 px */
-  --taille-corps: 1.0625rem;   /* 17 px */
-  --taille-chapo: 1.25rem;     /* 20 px */
-  --taille-titre-3: 1.5rem;    /* 24 px */
-  --taille-titre-2: 1.8125rem; /* 29 px */
-  --taille-titre-1: 2.1875rem; /* 35 px */
+  --taille-petit: 0.875rem;
+  --taille-corps: 1.0625rem;
+  --taille-chapo: 1.25rem;
+  --taille-titre-3: 1.5rem;
+  --taille-titre-2: 1.8125rem;
+  --taille-titre-1: 2.1875rem;
 
-  /* Échelle d'espacement */
-  --espace-xs: 0.25rem;  /*  4 px */
-  --espace-s: 0.5rem;    /*  8 px */
-  --espace-m: 0.75rem;   /* 12 px */
-  --espace-l: 1rem;      /* 16 px */
-  --espace-xl: 1.5rem;   /* 24 px */
-  --espace-2xl: 2.5rem;  /* 40 px */
-  --espace-3xl: 4rem;    /* 64 px */
+  --espace-xs: 0.25rem;
+  --espace-s: 0.5rem;
+  --espace-m: 0.75rem;
+  --espace-l: 1rem;
+  --espace-xl: 1.5rem;
+  --espace-2xl: 2.5rem;
+  --espace-3xl: 4rem;
 
-  /* Rayons */
   --rayon-image-bas: 8px;
   --rayon-arche-grande: 156px;
   --rayon-pilule: 999px;
 
-  /* Mise en page */
-  --hauteur-entete: 4rem;     /* 64 px */
-  --cible-tactile: 3rem;      /* 48 px, au-dessus des 44 px demandés */
+  --hauteur-entete: 4rem;
+  --cible-tactile: 3rem;
   --largeur-max: 72rem;
   --marge-page: var(--espace-xl);
 
-  /* Icônes Lucide (licence ISC), en masques : elles prennent la couleur du texte */
   --icone-hexagone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z'/%3E%3C/svg%3E");
   --icone-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6h16M4 12h16M4 18h16'/%3E%3C/svg%3E");
   --icone-fermer: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
   --icone-courriel: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='20' height='16' x='2' y='4' rx='2'/%3E%3Cpath d='m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7'/%3E%3C/svg%3E");
   --icone-telephone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/%3E%3C/svg%3E");
 }
-
-
-/* ==========================================================================
-   2. Base : remise à zéro légère et styles de texte (styles Figma)
-   ========================================================================== */
 
 *,
 *::before,
@@ -82,7 +58,7 @@ body {
   background-color: var(--couleur-surface-principale);
   color: var(--couleur-texte-principal);
   font-family: var(--police-texte);
-  font-size: var(--taille-corps);   /* Corps/Normal */
+  font-size: var(--taille-corps);
   line-height: 1.55;
 }
 
@@ -106,7 +82,6 @@ a {
   outline-offset: 3px;
 }
 
-/* Titre/1 */
 h1 {
   font-family: var(--police-titre);
   font-size: var(--taille-titre-1);
@@ -115,7 +90,6 @@ h1 {
   letter-spacing: -0.02em;
 }
 
-/* Titre/2 */
 h2 {
   font-family: var(--police-titre);
   font-size: var(--taille-titre-2);
@@ -124,7 +98,6 @@ h2 {
   letter-spacing: -0.015em;
 }
 
-/* Titre/3 */
 h3 {
   font-family: var(--police-titre);
   font-size: var(--taille-titre-3);
@@ -133,13 +106,11 @@ h3 {
   letter-spacing: -0.01em;
 }
 
-/* Petit */
 small {
   font-size: var(--taille-petit);
   line-height: 1.45;
 }
 
-/* Masqué à l'écran, lu par les lecteurs d'écran */
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -152,11 +123,6 @@ small {
   border: 0;
 }
 
-
-/* ==========================================================================
-   3. En-tête
-   ========================================================================== */
-
 .entete {
   display: flex;
   align-items: center;
@@ -167,7 +133,6 @@ small {
   background-color: var(--couleur-surface-principale);
 }
 
-/* Logo : icône hexagone + nom, style Titre/4 */
 .entete__logo {
   display: flex;
   align-items: center;
@@ -185,7 +150,6 @@ small {
   height: 24px;
 }
 
-/* Bouton Menu : l'icône remplace le mot, qui reste lu par les lecteurs d'écran */
 .entete__bouton-menu {
   position: relative;
   width: var(--cible-tactile);
@@ -210,9 +174,8 @@ small {
   mask: var(--icone-menu) center / contain no-repeat;
 }
 
-/* Menu ouvert : l'en-tête passe en sombre et l'icône devient une croix */
 .entete:has(.menu:popover-open) {
-  position: sticky; /* reste visible au-dessus du panneau même si la page a défilé */
+  position: sticky;
   top: 0;
   border-bottom-color: var(--couleur-surface-sombre);
   background-color: var(--couleur-surface-sombre);
@@ -231,18 +194,12 @@ small {
   mask-image: var(--icone-fermer);
 }
 
-
-/* ==========================================================================
-   4. Menu (mobile : panneau popover sous l'en-tête, « État — menu ouvert »)
-   ========================================================================== */
-
 .menu {
-  /* on remplace les styles par défaut du popover */
   inset: var(--hauteur-entete) 0 0 0;
   width: 100%;
   height: auto;
   margin: 0;
-  padding: var(--espace-2xl) var(--marge-page) var(--espace-3xl);
+  padding: calc(var(--espace-2xl) - var(--espace-s)) var(--marge-page) var(--espace-3xl);
   border: 0;
   background-color: var(--couleur-surface-sombre);
   color: var(--couleur-texte-inverse);
@@ -256,7 +213,6 @@ small {
   list-style: none;
 }
 
-/* Liens en Titre/2, cible tactile de 48 px minimum */
 .menu__lien {
   display: inline-flex;
   align-items: center;
@@ -275,7 +231,6 @@ small {
   text-underline-offset: 0.2em;
 }
 
-/* Page courante : couleur ET soulignement (pas seulement la couleur) */
 .menu__lien[aria-current="page"] {
   color: var(--couleur-texte-inverse-doux);
   text-decoration: underline;
@@ -287,11 +242,6 @@ small {
   outline-color: var(--couleur-texte-inverse-doux);
 }
 
-
-/* ==========================================================================
-   5. Pied de page
-   ========================================================================== */
-
 .pied {
   display: flex;
   flex-direction: column;
@@ -300,7 +250,6 @@ small {
   color: var(--couleur-texte-inverse);
 }
 
-/* Nom : icône hexagone + Titre/3 */
 .pied__nom {
   display: flex;
   align-items: center;
@@ -322,7 +271,6 @@ small {
   mask: var(--icone-hexagone) center / contain no-repeat;
 }
 
-/* Statut en Corps/Gras */
 .pied__statut {
   margin-bottom: var(--espace-xs);
   font-weight: 700;
@@ -335,21 +283,20 @@ small {
   font-style: normal;
 }
 
-/* Courriel et téléphone : un bloc à part, chaque ligne précédée de son icône */
 .pied__adresse p:has(a) {
   display: flex;
   align-items: center;
-  gap: var(--espace-s);
-  min-height: 2.75rem; /* 44 px : cible tactile */
+  min-height: 2.75rem;
 }
 
 .pied__adresse p:nth-child(3) {
-  margin-top: var(--espace-l);
+  margin-top: var(--espace-s);
 }
 
 .pied__adresse p:has(a)::before {
   content: "";
   flex: none;
+  margin-right: var(--espace-s);
   width: 20px;
   height: 20px;
   background-color: currentColor;
@@ -364,14 +311,18 @@ small {
   mask-image: var(--icone-telephone);
 }
 
+.pied__adresse p:has(a) {
+  font-size: 0;
+}
+
 .pied__adresse a {
+  font-size: var(--taille-corps);
   text-decoration: none;
 }
 
-/* Liens du pied : séparés par un filet clair */
 .pied__liens {
-  margin-top: var(--espace-xl);
-  padding-top: var(--espace-xl);
+  margin-top: var(--espace-l);
+  padding-top: var(--espace-l);
   border-top: 1px solid var(--couleur-voile-image);
 }
 
@@ -385,7 +336,7 @@ small {
 .pied__liens a {
   display: inline-flex;
   align-items: center;
-  min-height: 2.75rem; /* 44 px */
+  min-height: 2.75rem;
   text-decoration: none;
 }
 
@@ -399,14 +350,9 @@ small {
 }
 
 .pied__copyright {
-  margin-top: var(--espace-xl);
+  margin-top: var(--espace-l);
   color: var(--couleur-texte-inverse-doux);
 }
-
-
-/* ==========================================================================
-   6. Grand écran (à partir de 768 px) : menu en ligne dans l'en-tête
-   ========================================================================== */
 
 @media (min-width: 48em) {
   :root {
@@ -421,7 +367,6 @@ small {
     display: none;
   }
 
-  /* le popover redevient une simple navigation, toujours visible */
   .menu {
     display: block;
     position: static;
@@ -439,7 +384,6 @@ small {
     gap: var(--espace-xl);
   }
 
-  /* Liens en Corps/Gras */
   .menu__lien {
     font-family: var(--police-texte);
     font-size: var(--taille-corps);

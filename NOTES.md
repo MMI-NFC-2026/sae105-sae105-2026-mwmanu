@@ -17,7 +17,13 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 - Reste : pas de favicon (non demandé). CSS prévu l'après-midi.
 - Outils : travail fait avec l'aide d'une IA, relu et validé par moi.
 ## Le CSS
-
+## Mercredi après-midi
+- Système : variables reprises de la collection Figma (couleurs par rôle, 6 tailles en rem, 7 espacements, rayons), polices Nunito / Nunito Sans via @import Google Fonts.
+- En-tête : logo 24 px, bouton Menu remplacé par l'icône Lucide en mask CSS (le mot reste lu par les lecteurs d'écran).
+- Menu : popover en panneau sombre sur mobile, croix et en-tête sombre via :has(:popover-open), sans JS ; page courante soulignée (pas seulement colorée). Menu en ligne dès 768 px.
+- Pied de page : fond sombre, icônes courriel/téléphone en ::before, cibles ≥ 44 px.
+- Écarts : étiquettes « Courriel / Téléphone » gardées (HTML inchangé), pas de lien Accueil dans le menu, séparateur ondulé prévu avec le défi.
+- Test en serveur local OK (360 et 1280 px). Fait avec l'aide d'une IA, relu, validé et corrigé  par moi,
 ## Le défi de ma charte
 
 ## L’accessibilité
