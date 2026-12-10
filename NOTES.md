@@ -5,6 +5,7 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 ## La maquette
 - Jeudi : demande du client (ticket #2) reportée dans la maquette avant le site : horaires modifiés dans le composant Pied de page (donc sur les 8 pages) et sur Contact, soirée « 19 h à 23 h », bandeau « Nouveau » ajouté en haut de l'accueil. La maquette reste à jour jusqu'au rendu.
 - Difficulté : le plus long a été de créer toutes les variables et d'adapter la charte sur la première page. Ensuite, c'était plus facile. Une fois que j'avais bien avancé et compris la méthode, j'ai demandé à l'IA de finir les autres pages.
+- Retour sur la maquette : photos manquantes placées, séparateur ondulé passé en composant (12 instances), style de texte appliqué au bandeau.
 ## mercredi matin 
 - Écart avec CONTENU.md : la légende indiquait « 1 min 20 », le clip dure 13 s. J'ai mis « 13 s » pour rester exact.
 - Mentions légales : hébergeur Netlify mis à jour (101 2nd Street, San Francisco, CA 94105), crédit vidéo, « Google Fonts », ligne « Site réalisé par » avec le groupe A2. -> prposé par l'ia, validé par moi.
