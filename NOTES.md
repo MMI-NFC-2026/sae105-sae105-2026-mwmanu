@@ -3,33 +3,41 @@
 Pour chaque section, note au fil de la semaine tes choix et tes difficultés : ce que tu as essayé, ce qui n’a pas marché, ce que tu as retenu. Quelques lignes suffisent, mais aucune section ne reste vide.
 
 ## La maquette
-
-## Le HTML
+- Jeudi : demande du client (ticket #2) reportée dans la maquette avant le site : horaires modifiés dans le composant Pied de page (donc sur les 8 pages) et sur Contact, soirée « 19 h à 23 h », bandeau « Nouveau » ajouté en haut de l'accueil. La maquette reste à jour jusqu'au rendu.
+- Difficulté : le plus long a été de créer toutes les variables et d'adapter la charte sur la première page. Ensuite, c'était plus facile. Une fois que j'avais bien avancé et compris la méthode, j'ai demandé à l'IA de finir les autres pages.
 ## mercredi matin 
-- Images : les 13 WebP étaient déjà exportés. J'ai corrigé les attributs height de 12 images pour qu'ils correspondent aux vraies dimensions (ex. fiche-1-galerie-2 en 640 × 960, mots-en-fuite en 640 × 640).
-- Logo : medias/logo.svg activé dans l'en-tête des 8 pages (alt vide car le nom du site est dans le même lien).
-- Vidéo : ajout de medias/soiree-jeux.mp4 (« Friends Playing Board Game », Pavel Danilyuk, Pexels, 1280 × 720) et de sous-titres français soiree-jeux.vtt.
 - Écart avec CONTENU.md : la légende indiquait « 1 min 20 », le clip dure 13 s. J'ai mis « 13 s » pour rester exact.
-- Mentions légales : hébergeur Netlify mis à jour (101 2nd Street, San Francisco, CA 94105), crédit vidéo, « Google Fonts », ligne « Site réalisé par » avec le groupe A2.
+- Mentions légales : hébergeur Netlify mis à jour (101 2nd Street, San Francisco, CA 94105), crédit vidéo, « Google Fonts », ligne « Site réalisé par » avec le groupe A2. -> prposé par l'ia, validé par moi.
 - Commentaire auteur ajouté en tête des 8 pages.
-- Typographie : espaces fines insécables gardées avant « : ».
 - Validation W3C : 8 pages sans erreur ni avertissement. Test en serveur local OK (liens, images, vidéo, sous-titres).
-- Reste : pas de favicon (non demandé). CSS prévu l'après-midi.
 - Outils : travail fait avec l'aide d'une IA, relu et validé par moi.
 ## Le CSS
 ## Mercredi après-midi
-- Système : variables reprises de la collection Figma (couleurs par rôle, 6 tailles en rem, 7 espacements, rayons), polices Nunito / Nunito Sans via @import Google Fonts.
-- En-tête : logo 24 px, bouton Menu remplacé par l'icône Lucide en mask CSS (le mot reste lu par les lecteurs d'écran).
-- Menu : popover en panneau sombre sur mobile, croix et en-tête sombre via :has(:popover-open), sans JS ; page courante soulignée (pas seulement colorée). Menu en ligne dès 768 px.
-- Pied de page : fond sombre, icônes courriel/téléphone en ::before, cibles ≥ 44 px.
 - Écarts : étiquettes « Courriel / Téléphone » gardées (HTML inchangé), pas de lien Accueil dans le menu, séparateur ondulé prévu avec le défi.
 - Test en serveur local OK (360 et 1280 px). Fait avec l'aide d'une IA, relu, validé et corrigé  par moi,
+## Jeudi matin
+- Contact : plan d'accès exporté depuis OpenStreetMap (640 × 360, WebP) avec le crédit « © les contributeurs d'OpenStreetMap », repris aussi dans les mentions légales. L'adresse est fictive : le plan est centré sur le centre d'Audincourt.
+- Erreur de ma part : mercredi, j'avais mis une media query pour afficher le menu en ligne sur grand écran, alors que la consigne n'en voulait pas. Corrigé jeudi : plus aucune media query, le site suit la version mobile de Figma en restant fluide (grilles en repeat(auto-fill, minmax()), menu en hamburger à toutes les largeurs).
+- Demande client (ticket #2) : horaires mis à jour partout, soirée jusqu'à 23 h, bandeau « Nouveau » en haut de l'accueil. À retirer début mars.
+- Écarts : CONTENU.md garde les anciens horaires (fichier du kit) ; le bloc vidéo n'a pas l'habillage du Figma (lecteur natif gardé).
+- Validation W3C : 8 pages sans erreur ni avertissement, CSS valide (j'ai aussi corrigé un raccourci mask du pied de page refusé par le validateur). Fait avec l'aide d'une IA, relu et validé par moi.
 ## Le défi de ma charte
-
+- Images en arche : border-radius elliptique (50 % / 75 % avec aspect-ratio 3/2) pour l'accroche et la photo des fiches, arches carrées pour la galerie.
+- Coins asymétriques : variables --rayon-carte (32/4/32/4) et --rayon-encart (4/4/32/4) pour les cartes, encarts, citation, vidéo, plan et partenaires.
+- Séparateurs ondulés : un SVG en ligne dans une variable --vague, appliqué en mask sur un ::before posé au-dessus de chaque section de couleur et du pied de page (couleur héritée de la section, aucun élément HTML ajouté).
 ## L’accessibilité
 
 ## Le poids des pages
 
 ## Le JavaScript
+- Carrousel « Les coups de cœur » : défilement horizontal avec scroll-snap en CSS (marche au doigt sans JS) ; js/carrousel.js fait défiler d'une carte avec les boutons ‹ ›, sans animation si prefers-reduced-motion. Boutons masqués dès 1024 px où les 3 cartes sont visibles.
 
 ## L’IA
+
+- Outil : Claude, avec accès à mon dossier et à Figma. Je donnais les consignes, l'IA modifiait, je relisais, testais et faisais les commits.
+- Maquette : j'ai créé les variables et adapté la charte sur la première page, puis l'IA a fini les autres pages.
+- HTML : les pages partagent la même structure de base (head, en-tête, menu, pied de page), seul le contenu change. J'ai commencé à la main pour prendre en main le projet et bien comprendre la structure, puis j'ai fait faire la suite par l'IA, ce qui était répétitif.
+- CSS et JS : écrits par l'IA d'après mes consignes et la maquette.
+- Ticket #2 : j'ai décidé de reporter la demande du client dans la maquette Figma, comme le demande la consigne, et j'ai fait faire la modification par l'IA.
+- Erreurs commises par l'IA, que j'ai repérées et fait corriger : des commentaires dans le CSS alors que je n'en voulais pas, des écarts avec la maquette alors qu'elle disait que tout correspondait, une propriété CSS invalide détectée au W3C.
+- Ce que j'en retiens : l'IA va vite mais peut se tromper avec assurance. Je vérifie tout dans le navigateur et au W3C avant chaque commit.
