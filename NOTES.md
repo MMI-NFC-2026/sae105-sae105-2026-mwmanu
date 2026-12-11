@@ -30,8 +30,19 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 - Coins asymétriques : variables --rayon-carte (32/4/32/4) et --rayon-encart (4/4/32/4) pour les cartes, encarts, citation, vidéo, plan et partenaires.
 - Séparateurs ondulés : un SVG en ligne dans une variable --vague, appliqué en mask sur un ::before posé au-dessus de chaque section de couleur et du pied de page (couleur héritée de la section, aucun élément HTML ajouté).
 ## L’accessibilité
+- Toutes les photos ont un alt qui les décrit. Le logo a un alt vide, car le nom est écrit à côté.
+- Un seul h1 par page, des sections avec leur titre, aria-current sur la page en cours.
+- Contrastes vérifiés : tous au-dessus de 4,5:1 (13,2:1 pour le texte principal).
+- Focus bien visible au clavier, boutons de 48 px minimum pour le tactile.
+- Formulaire : un label par champ. Vidéo : sous-titres en français.
+- Le carrousel ne s’anime pas si l’utilisateur a réduit les animations, et la visionneuse se ferme avec Échap.
+- Ce qui manque : un lien « Aller au contenu ».
 
 ## Le poids des pages
+- Mesuré dans Chrome, cache désactivé : entre 111 ko (404) et 327 ko (Lanterne) par page, polices comprises.
+- Ce qui pèse le plus, ce sont les photos, alors je les ai passées en WebP : 12 à 65 ko au lieu de 160 à 580 ko en JPEG.
+- La vidéo fait 3,8 Mo, mais elle ne se charge que si on clique sur lecture (preload="metadata").
+- Les icônes sont en SVG dans le CSS, donc aucune requête en plus.
 
 ## Le JavaScript
 - Carrousel « Les coups de cœur » : défilement horizontal avec scroll-snap en CSS (marche au doigt sans JS) ; js/carrousel.js fait défiler d'une carte avec les boutons ‹ ›, sans animation si prefers-reduced-motion.
