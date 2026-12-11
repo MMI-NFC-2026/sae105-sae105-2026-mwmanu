@@ -1380,3 +1380,8 @@ body:has(.visionneuse[open]) {
 .cartes__item[hidden] {
   display: none;
 }
+
+.carrousel__bouton:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

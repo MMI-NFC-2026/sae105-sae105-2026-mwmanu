@@ -34,7 +34,8 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 ## Le poids des pages
 
 ## Le JavaScript
-- Carrousel « Les coups de cœur » : défilement horizontal avec scroll-snap en CSS (marche au doigt sans JS) ; js/carrousel.js fait défiler d'une carte avec les boutons ‹ ›, sans animation si prefers-reduced-motion. Boutons masqués dès 1024 px où les 3 cartes sont visibles.
+- Carrousel « Les coups de cœur » : défilement horizontal avec scroll-snap en CSS (marche au doigt sans JS) ; js/carrousel.js fait défiler d'une carte avec les boutons ‹ ›, sans animation si prefers-reduced-motion.
+- Vendredi : carrousel corrigé. Depuis le retrait des media queries, les flèches restaient affichées sur grand écran sans rien faire défiler. Elles restent visibles, comme dans la maquette, mais sont grisées quand il n'y a rien à faire défiler, ainsi qu'au début et à la fin de la liste.
 - Visionneuse photo (ticket #3) sur /lanterne.html et /archipel.html : js/visionneuse.js. Toucher la grande photo ou une photo de la galerie l'ouvre en grand par-dessus la page, sans recadrage. Boutons Précédente / Suivante (en boucle), Fermer, compteur « Photo 1 sur 3 », légende sous la photo quand elle en a une.
 - Écart : le ticket demandait src/js/, mais le dépôt n'a pas de dossier src. Le script est dans js/ à côté de carrousel.js.
 
