@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- Auteur : Emmanuel MWANDA BINDA, BUT MMI, groupe A2 — SAÉ 105, client fictif Le Dé Rouge -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanterne — Le Dé Rouge</title>
+  <meta name="description" content="Une nuit de tempête, un phare éteint : ensemble, vous devez rallumer la lanterne avant que les bateaux ne s’échouent. On gagne ou on perd tous ensemble.">
+  <link rel="icon" href="/medias/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/visionneuse.js" defer></script>
+</head>
+<body>
+  <header class="entete">
+    <a class="entete__logo" href="/index.html">
+      <img src="/medias/logo.svg" alt="" width="40" height="40">
+      Le Dé Rouge
+    </a>
+    <button class="entete__bouton-menu" type="button" popovertarget="menu">Menu</button>
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="menu__lien" href="/index.html">Accueil</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/jeux.html" aria-current="page">Les jeux</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/la-ludotheque.html">La ludothèque</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/contact.html">Contact</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <nav class="ariane" aria-label="Fil d'Ariane">
+      <ol class="ariane__liste">
+        <li class="ariane__item"><a href="/index.html">Accueil</a></li>
+        <li class="ariane__item"><a href="/jeux.html">Les jeux</a></li>
+        <li class="ariane__item"><span aria-current="page">Lanterne</span></li>
+      </ol>
+    </nav>
+
+    <header class="fiche__entete">
+      <p class="fiche__etiquette">Coopératif</p>
+      <h1 class="fiche__titre">Lanterne</h1>
+      <p class="fiche__chapo">Une nuit de tempête, un phare éteint : ensemble, vous devez rallumer la lanterne avant que les bateaux ne s’échouent. On gagne ou on perd tous ensemble.</p>
+      <figure class="fiche__photo">
+        <img src="/medias/item-1-lanterne-grand.webp" alt="Une partie à plusieurs autour d’une grande table" width="800" height="533">
+        <figcaption>Une partie de Lanterne : autour de la table, personne ne joue contre personne.</figcaption>
+      </figure>
+    </header>
+
+    <section class="infos" aria-labelledby="infos-titre">
+      <h2 id="infos-titre">Infos pratiques</h2>
+      <dl class="infos__liste">
+        <div class="infos__ligne">
+          <dt class="infos__nom">Joueurs</dt>
+          <dd class="infos__valeur">2 à 5</dd>
+        </div>
+        <div class="infos__ligne">
+          <dt class="infos__nom">Âge</dt>
+          <dd class="infos__valeur">dès 8 ans</dd>
+        </div>
+        <div class="infos__ligne">
+          <dt class="infos__nom">Durée</dt>
+          <dd class="infos__valeur">45 minutes</dd>
+        </div>
+        <div class="infos__ligne">
+          <dt class="infos__nom">Type</dt>
+          <dd class="infos__valeur">coopératif</dd>
+        </div>
+        <div class="infos__ligne">
+          <dt class="infos__nom">Disponibilité</dt>
+          <dd class="infos__valeur">2 exemplaires, 1 disponible</dd>
+        </div>
+      </dl>
+      <a class="btn btn--primaire infos__action" href="/contact.html">Réserver ce jeu</a>
+    </section>
+
+    <section class="raisons" aria-labelledby="raisons-titre">
+      <h2 id="raisons-titre">Pourquoi on l’aime</h2>
+      <ul class="raisons__liste">
+        <li>Personne ne reste sur le côté : chacun a un rôle</li>
+        <li>Les règles s’expliquent en cinq minutes</li>
+        <li>Trois niveaux de difficulté, pour rejouer longtemps</li>
+        <li>Idéal pour jouer avec des enfants sans les laisser gagner</li>
+      </ul>
+    </section>
+
+    <aside class="conseil" aria-labelledby="conseil-titre">
+      <h2 id="conseil-titre">Le conseil de la ludothécaire</h2>
+      <p>Commencez au niveau « brise légère » : la tempête arrive bien assez vite.</p>
+    </aside>
+
+    <section class="galerie" aria-labelledby="galerie-titre">
+      <h2 id="galerie-titre">En images</h2>
+      <ul class="galerie__liste">
+        <li class="galerie__item"><img class="galerie__image" src="/medias/fiche-1-galerie-1.webp" alt="Une famille qui joue autour d’une table" width="640" height="435" loading="lazy"></li>
+        <li class="galerie__item"><img class="galerie__image" src="/medias/fiche-1-galerie-2.webp" alt="Des pions en bois en gros plan" width="640" height="960" loading="lazy"></li>
+      </ul>
+    </section>
+
+    <section class="autre-jeu" aria-labelledby="autre-titre">
+      <h2 id="autre-titre">Un autre jeu ?</h2>
+      <ul class="cartes">
+      <li class="cartes__item">
+        <article class="carte">
+          <h3 class="carte__titre"><a class="carte__lien" href="/archipel.html">Archipel</a></h3>
+          <p class="carte__etiquette">Stratégie</p>
+          <p class="carte__infos">2 à 4 joueurs · dès 12 ans</p>
+          <p class="carte__infos">1 h 30</p>
+          <img class="carte__image" src="/medias/item-4-archipel.webp" alt="Une carte maritime parcourue de routes" width="640" height="365" loading="lazy">
+        </article>
+      </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="pied">
+    <p class="pied__nom">Le Dé Rouge</p>
+    <p class="pied__statut">Ludothèque associative</p>
+    <address class="pied__adresse">
+      <p>7 place des Halles, 25400 Audincourt</p>
+      <p>mercredi 14 h – 19 h · vendredi 17 h – 23 h · samedi 10 h – 18 h · dimanche 14 h – 18 h</p>
+      <p>Courriel : <a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a></p>
+      <p>Téléphone : <a href="tel:+33353010033">03 53 01 00 33</a></p>
+    </address>
+    <nav class="pied__liens" aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="/jeux.html">Les jeux</a></li>
+        <li><a href="/la-ludotheque.html">La ludothèque</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <p class="pied__copyright"><small>© 2027 Le Dé Rouge — association loi 1901</small></p>
+  </footer>
+</body>
+</html>

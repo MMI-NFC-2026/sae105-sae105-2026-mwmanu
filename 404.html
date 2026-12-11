@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Auteur : Emmanuel MWANDA BINDA, BUT MMI, groupe A2 — SAÉ 105, client fictif Le Dé Rouge -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable — Le Dé Rouge</title>
+  <meta name="description" content="Cette page n’existe pas. Cherchez un jeu ou repartez de l’accueil de la ludothèque Le Dé Rouge.">
+  <link rel="icon" href="/medias/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="entete__logo" href="/index.html">
+      <img src="/medias/logo.svg" alt="" width="40" height="40">
+      Le Dé Rouge
+    </a>
+    <button class="entete__bouton-menu" type="button" popovertarget="menu">Menu</button>
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <ul class="menu__liste">
+        <li class="menu__item"><a class="menu__lien" href="/index.html">Accueil</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/jeux.html">Les jeux</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/la-ludotheque.html">La ludothèque</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/contact.html">Contact</a></li>
+        <li class="menu__item"><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Page introuvable</h1>
+    <p>La page demandée n’existe pas ou a changé d’adresse (erreur 404). Cherchez un jeu ou repartez de l’accueil.</p>
+
+    <form class="recherche" role="search" action="/jeux.html" method="get">
+      <label class="recherche__label" for="recherche">Rechercher un jeu</label>
+      <input class="recherche__champ" id="recherche" name="q" type="search">
+      <button class="btn recherche__action" type="submit">Rechercher</button>
+    </form>
+
+    <p><a class="btn btn--primaire" href="/index.html">Retour à l’accueil</a></p>
+  </main>
+  <footer class="pied">
+    <p class="pied__nom">Le Dé Rouge</p>
+    <p class="pied__statut">Ludothèque associative</p>
+    <address class="pied__adresse">
+      <p>7 place des Halles, 25400 Audincourt</p>
+      <p>mercredi 14 h – 19 h · vendredi 17 h – 23 h · samedi 10 h – 18 h · dimanche 14 h – 18 h</p>
+      <p>Courriel : <a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a></p>
+      <p>Téléphone : <a href="tel:+33353010033">03 53 01 00 33</a></p>
+    </address>
+    <nav class="pied__liens" aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="/jeux.html">Les jeux</a></li>
+        <li><a href="/la-ludotheque.html">La ludothèque</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <p class="pied__copyright"><small>© 2027 Le Dé Rouge — association loi 1901</small></p>
+  </footer>
+</body>
+</html>
