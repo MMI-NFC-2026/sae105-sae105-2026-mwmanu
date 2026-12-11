@@ -1246,3 +1246,133 @@ textarea:hover {
 .recherche + p {
   margin-top: var(--espace-2xl);
 }
+
+.visionneuse__declencheur {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.visionneuse__declencheur:focus-visible {
+  outline: none;
+}
+
+.visionneuse__declencheur:focus-visible img {
+  outline: 3px solid var(--couleur-accent-principal);
+  outline-offset: 3px;
+}
+
+.visionneuse {
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: var(--espace-l) var(--marge-page);
+  border: 0;
+  background-color: var(--couleur-surface-sombre);
+  color: var(--couleur-texte-inverse);
+}
+
+.visionneuse[open] {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--espace-l);
+}
+
+.visionneuse::backdrop {
+  background-color: var(--couleur-surface-sombre);
+}
+
+body:has(.visionneuse[open]) {
+  overflow: hidden;
+}
+
+.visionneuse :focus-visible {
+  outline-color: var(--couleur-texte-inverse-doux);
+}
+
+.visionneuse__barre,
+.visionneuse__controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-m);
+  width: 100%;
+  max-width: var(--largeur-max);
+  margin-inline: auto;
+}
+
+.visionneuse__compteur {
+  color: var(--couleur-texte-inverse-doux);
+  font-size: var(--taille-petit);
+}
+
+.visionneuse__figure {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: var(--espace-m);
+  min-height: 0;
+}
+
+.visionneuse__image {
+  max-height: calc(100dvh - 14rem);
+  width: auto;
+  object-fit: contain;
+  border-radius: var(--rayon-carte);
+}
+
+.visionneuse__legende {
+  max-width: 40rem;
+  color: var(--couleur-texte-inverse-doux);
+  font-size: var(--taille-petit);
+  line-height: 1.45;
+  text-align: center;
+}
+
+.visionneuse__bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-s);
+  min-height: var(--cible-tactile);
+  padding: var(--espace-m) var(--espace-l);
+  border: 2px solid var(--couleur-texte-inverse-doux);
+  border-radius: var(--rayon-pilule);
+  background: none;
+  color: var(--couleur-texte-inverse);
+  font-family: var(--police-texte);
+  font-size: var(--taille-corps);
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.visionneuse__bouton::before {
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background-color: currentColor;
+  mask: var(--icone-fleche-gauche) center / contain no-repeat;
+}
+
+.visionneuse__bouton--fermer::before {
+  mask-image: var(--icone-fermer);
+}
+
+.visionneuse__bouton--suivant {
+  flex-direction: row-reverse;
+}
+
+.visionneuse__bouton--suivant::before {
+  mask-image: var(--icone-fleche-droite);
+}
+
+.visionneuse__bouton:hover {
+  background-color: var(--couleur-accent-principal);
+}
