@@ -12,7 +12,7 @@
 
 - **Nom** : Emmanuel MWANDA BINDA
 - **Groupe** : Gr A2
-- **URL du site** :
+- **URL du site** : http://le-de-rouge.emmanuelmwandabinda.fr
 - **URL Figma** : https://www.figma.com/design/MG3bUPyDeYPDqGv4duVwlL
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
