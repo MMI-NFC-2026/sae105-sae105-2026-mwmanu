@@ -1376,3 +1376,7 @@ body:has(.visionneuse[open]) {
 .visionneuse__bouton:hover {
   background-color: var(--couleur-accent-principal);
 }
+
+.cartes__item[hidden] {
+  display: none;
+}
