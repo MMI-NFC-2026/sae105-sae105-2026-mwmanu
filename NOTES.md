@@ -15,7 +15,10 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 ## Le CSS
 ## Mercredi après-midi
 - Écarts : étiquettes « Courriel / Téléphone » gardées (HTML inchangé), pas de lien Accueil dans le menu, séparateur ondulé prévu avec le défi.
-- Test en serveur local OK (360 et 1280 px). Fait avec l'aide d'une IA, relu, validé et corrigé  par moi,
+- Test en serveur local OK (360 et 1280 px). Fait avec l'aide d'une IA, relu, validé et corrigé  par moi
+- Bloc visionneuse__… ajouté à la fin de styles.css, sans media query. Aucune classe existante modifiée. Contour de focus en arche comme les photos.
+- Maquette : composant « État — visionneuse ouverte » dans Figma (page Composants + instance sur la page Maquette).
+- Validation W3C : HTML sans erreur, CSS valide. Fait avec l'aide d'une IA, relu et validé par moi.
 ## Jeudi matin
 - Contact : plan d'accès exporté depuis OpenStreetMap (640 × 360, WebP) avec le crédit « © les contributeurs d'OpenStreetMap », repris aussi dans les mentions légales. L'adresse est fictive : le plan est centré sur le centre d'Audincourt.
 - Erreur de ma part : mercredi, j'avais mis une media query pour afficher le menu en ligne sur grand écran, alors que la consigne n'en voulait pas. Corrigé jeudi : plus aucune media query, le site suit la version mobile de Figma en restant fluide (grilles en repeat(auto-fill, minmax()), menu en hamburger à toutes les largeurs).
@@ -32,6 +35,8 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 
 ## Le JavaScript
 - Carrousel « Les coups de cœur » : défilement horizontal avec scroll-snap en CSS (marche au doigt sans JS) ; js/carrousel.js fait défiler d'une carte avec les boutons ‹ ›, sans animation si prefers-reduced-motion. Boutons masqués dès 1024 px où les 3 cartes sont visibles.
+- Visionneuse photo (ticket #3) sur /lanterne.html et /archipel.html : js/visionneuse.js. Toucher la grande photo ou une photo de la galerie l'ouvre en grand par-dessus la page, sans recadrage. Boutons Précédente / Suivante (en boucle), Fermer, compteur « Photo 1 sur 3 », légende sous la photo quand elle en a une.
+- Écart : le ticket demandait src/js/, mais le dépôt n'a pas de dossier src. Le script est dans js/ à côté de carrousel.js.
 
 ## L’IA
 
